@@ -1,0 +1,2 @@
+# Place certificate images (.png, .jpg) or PDFs (.pdf) in this folder,
+# then update `documentUrl` in `src/data/portfolioData.ts`.

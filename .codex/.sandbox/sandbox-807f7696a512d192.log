@@ -1,0 +1,8 @@
+[2026-10-13T11:56:53.453533900+00:00] ensuring sandbox users offline=CodexSandboxOffline online=CodexSandboxOnline
+[2026-10-13T11:56:53.841940100+00:00] firewall rule configured name=codex_sandbox_offline_block_loopback_udp protocol=17 RemoteAddresses=127.0.0.0/8,::/127 RemotePorts=* LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-447481415-3307835331-1506861434-1004)
+[2026-10-13T11:56:54.025178500+00:00] firewall rule configured name=codex_sandbox_offline_block_loopback_tcp protocol=6 RemoteAddresses=127.0.0.0/8,::/127 RemotePorts=* LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-447481415-3307835331-1506861434-1004)
+[2026-10-13T11:56:54.243520200+00:00] firewall rule configured name=codex_sandbox_offline_block_loopback_tcp protocol=6 RemoteAddresses=127.0.0.0/8,::/127 RemotePorts=1-65535 LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-447481415-3307835331-1506861434-1004)
+[2026-10-13T11:56:54.429215300+00:00] firewall rule configured name=codex_sandbox_offline_block_outbound protocol=256 RemoteAddresses=0.0.0.0-126.255.255.255,128.0.0.0-255.255.255.255,::,::2-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff RemotePorts=* LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-447481415-3307835331-1506861434-1004)
+[2026-10-13T11:56:54.599713800+00:00] firewall rule configured name=codex_sandbox_offline_block_inbound protocol=256 RemoteAddresses=0.0.0.0-126.255.255.255,128.0.0.0-255.255.255.255,::,::2-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff RemotePorts=* LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-447481415-3307835331-1506861434-1004)
+[2026-10-13T11:56:54.607739600+00:00] WFP setup succeeded for CodexSandboxOffline with 12 installed filters
+[2026-10-13 17:26:54.613 codex-windows-sandbox-setup.exe] setup provisioning binary completed

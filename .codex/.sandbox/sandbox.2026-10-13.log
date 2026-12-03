@@ -1,0 +1,27 @@
+[2026-10-13 17:26:55.142 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\2e5e00daee91c61d\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\2e5e00daee91c61d, payload_len=4860)
+[2026-10-13T11:56:57.371446+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update: The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-10-13T11:56:57.380051300+00:00] granting read/execute ACE to C:\Users\vsath\AppData\Local\OpenAI\Codex for sandbox users
+[2026-10-13T11:56:57.408412600+00:00] read-acl-only mode: applying read ACLs
+[2026-10-13T11:56:57.410610600+00:00] granting read ACE to C:\Users\vsath\-1.14-windows.xml for sandbox users
+[2026-10-13T11:56:57.411023500+00:00] granting read ACE to C:\Users\vsath\.antigravity for sandbox users
+[2026-10-13T11:56:59.966787900+00:00] granting read ACE to C:\Users\vsath\.cache for sandbox users
+[2026-10-13T11:56:59.969448900+00:00] granting read ACE to C:\Users\vsath\.codex for sandbox users
+[2026-10-13T11:57:06.618353+00:00] setup refresh: processed 0 write roots (read roots delegated); errors=[]
+[2026-10-13 17:27:06.618 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-10-13T11:57:08.171114400+00:00] granting read ACE to C:\Users\vsath\.copilot for sandbox users
+[2026-10-13T11:57:08.184736800+00:00] granting read ACE to C:\Users\vsath\.gemini for sandbox users
+[2026-10-13T11:57:09.658641400+00:00] granting read ACE to C:\Users\vsath\.git for sandbox users
+[2026-10-13T11:57:09.685343400+00:00] granting read ACE to C:\Users\vsath\.gitconfig for sandbox users
+[2026-10-13T11:57:09.687130700+00:00] granting read ACE to C:\Users\vsath\.idlerc for sandbox users
+[2026-10-13T11:57:09.690596300+00:00] granting read ACE to C:\Users\vsath\.ipynb_checkpoints for sandbox users
+[2026-10-13T11:57:09.696929600+00:00] granting read ACE to C:\Users\vsath\.ipython for sandbox users
+[2026-10-13T11:57:09.710443100+00:00] granting read ACE to C:\Users\vsath\.jdks for sandbox users
+[2026-10-13T11:57:09.716358500+00:00] granting read ACE to C:\Users\vsath\.jupyter for sandbox users
+[2026-10-13T11:57:09.727207900+00:00] granting read ACE to C:\Users\vsath\.lesshst for sandbox users
+[2026-10-13T11:57:09.728997500+00:00] granting read ACE to C:\Users\vsath\.matplotlib for sandbox users
+[2026-10-13T11:57:09.735708500+00:00] granting read ACE to C:\Users\vsath\.node_repl_history for sandbox users
+[2026-10-13T11:57:09.739294100+00:00] granting read ACE to C:\Users\vsath\.python_history for sandbox users
+[2026-10-13T11:57:09.742145900+00:00] granting read ACE to C:\Users\vsath\.redhat for sandbox users
+[2026-10-13T11:57:09.744850700+00:00] granting read ACE to C:\Users\vsath\.vscode for sandbox users
+[2026-10-13T11:57:29.985336100+00:00] granting read ACE to C:\Users\vsath\.vscode-shared for sandbox users
+[2026-10-13T11:57:29.989022500+00:00] granting read ACE to C:\Users\vsath\AppData for sandbox users

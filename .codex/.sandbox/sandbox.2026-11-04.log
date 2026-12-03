@@ -1,0 +1,330 @@
+[2026-11-04 08:36:00.710 codex.exe] MXC availability: true
+[2026-11-04 08:36:00.713 codex.exe] Windows sandbox selection: mxc
+[2026-11-04 12:05:53.285 codex.exe] MXC availability: true
+[2026-11-04 12:05:53.288 codex.exe] Windows sandbox selection: elevated
+[2026-11-04 18:16:27.392 codex.exe] MXC availability: true
+[2026-11-04 18:16:27.396 codex.exe] Windows sandbox selection: elevated
+[2026-11-04 18:48:26.297 codex.exe] MXC availability: true
+[2026-11-04 18:48:26.298 codex.exe] Windows sandbox selection: elevated
+[2026-11-04 18:48:27.009 codex.exe] MXC availability: true
+[2026-11-04 18:48:27.009 codex.exe] Windows sandbox selection: elevated
+[2026-11-04 18:48:47.277 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Conte
+[2026-11-04 18:48:47.480 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:18:50.967461200+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:18:51.012317800+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:18:51.014422500+00:00] granting read ACE to C:\Users\vsath\-1.14-windows.xml for sandbox users
+[2026-11-04T13:18:51.016661300+00:00] granting read ACE to C:\Users\vsath\.lesshst for sandbox users
+[2026-11-04T13:18:51.017641900+00:00] granting read ACE to C:\Users\vsath\.m2 for sandbox users
+[2026-11-04T13:18:51.378017400+00:00] granting read ACE to C:\Users\vsath\AppData for sandbox users
+[2026-11-04T13:18:51.824646800+00:00] granting write ACE to C:\Users\vsath\.codex\visualizations\2026\11\04\01a1a6b5-f52c-7c31-8e5e-66a5775908b5 for sandbox group and capability SID
+[2026-11-04T13:18:51.851173600+00:00] granting write ACE to C:\Users\vsath\AppData\Local\Temp for sandbox group and capability SID
+[2026-11-04T13:18:51.870618100+00:00] granting write ACE to C:\Users\vsath\Documents\Codex for sandbox group and capability SID
+[2026-11-04T13:18:51.889033300+00:00] granting write ACE to C:\Users\vsath\Documents\Codex\2026-11-04\referenced-chatgpt-conversation-this-is-an for sandbox group and capability SID
+[2026-11-04T13:18:52.504294400+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:48:52.504 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:48:52.734 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:48:53.415 codex.exe] helper copy: recopied command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:48:53.416 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:48:54.917 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:48:54.950 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04 18:49:01.426 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Conte
+[2026-11-04 18:49:01.693 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:19:01.775189300+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:19:01.775260100+00:00] read ACL helper already running; skipping spawn
+[2026-11-04T13:19:02.450311200+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:49:02.450 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:49:02.772 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:02.772 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:02.772 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:02.820 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:49:02.845 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04 18:49:09.941 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Child
+[2026-11-04 18:49:10.279 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:19:10.350790700+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:19:10.350872500+00:00] read ACL helper already running; skipping spawn
+[2026-11-04T13:19:11.026341500+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:49:11.026 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:49:11.315 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:11.315 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:11.316 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:11.366 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:49:11.392 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04 18:49:26.414 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Child
+[2026-11-04 18:49:26.849 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:19:26.921921500+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:19:26.922003+00:00] read ACL helper already running; skipping spawn
+[2026-11-04T13:19:27.677631200+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:49:27.677 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:49:27.974 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:27.974 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:27.975 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:28.029 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:49:28.066 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04 18:49:39.149 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+& 'C:/Use
+[2026-11-04 18:49:39.527 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:19:39.613205100+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:19:39.613330500+00:00] read ACL helper already running; skipping spawn
+[2026-11-04T13:19:40.471923+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:49:40.471 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:49:40.782 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:40.783 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:40.783 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:40.841 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:49:40.867 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04 18:49:49.657 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+from p
+[2026-11-04 18:49:50.009 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:19:50.080022+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:19:50.080094800+00:00] read ACL helper already running; skipping spawn
+[2026-11-04T13:19:50.783218+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:49:50.783 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:49:51.110 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:51.110 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:51.110 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:49:51.170 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:49:51.199 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04 18:50:02.731 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$env:PYTH
+[2026-11-04 18:50:03.324 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:20:03.378330800+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:20:03.378389200+00:00] read ACL helper already running; skipping spawn
+[2026-11-04T13:20:03.914728800+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:50:03.914 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:50:04.459 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:04.460 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:04.460 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:04.503 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:50:04.525 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04 18:50:15.909 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$env:PYTH
+[2026-11-04 18:50:16.559 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:20:16.874089600+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:20:16.874148500+00:00] read ACL helper already running; skipping spawn
+[2026-11-04T13:20:17.499924300+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:50:17.499 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:50:18.089 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:18.091 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:18.092 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:18.142 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:50:18.165 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04 18:50:26.274 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+node 'C:/
+[2026-11-04 18:50:26.937 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:20:26.998628200+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:20:26.998688100+00:00] read ACL helper already running; skipping spawn
+[2026-11-04T13:20:27.586471+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:50:27.586 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:50:28.203 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:28.204 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:28.205 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:28.254 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:50:28.280 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04 18:50:37.055 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$env:PYTH
+[2026-11-04 18:50:37.747 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:20:37.815002700+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:20:37.815060700+00:00] read ACL helper already running; skipping spawn
+[2026-11-04T13:20:38.461783800+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:50:38.461 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:50:39.086 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:39.087 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:39.089 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:39.140 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:50:39.179 codex-command-runner-0.166.0-alpha.6.exe] junction: failed to create C:\Users\Default\.codex\.sandbox\cwd: Access is denied. (os error 5)
+[2026-11-04T13:20:42.866911+00:00] granting read ACE to C:\Users\vsath\AppData\Local\Microsoft\Windows\INetCookies for sandbox users
+[2026-11-04T13:20:42.881342400+00:00] granting read ACE to C:\Users\vsath\AppData\Roaming\Microsoft\Windows\Network Shortcuts for sandbox users
+[2026-11-04T13:20:42.886569+00:00] granting read ACE to C:\Users\vsath\AppData\Roaming\Microsoft\Windows\Printer Shortcuts for sandbox users
+[2026-11-04T13:20:42.889864500+00:00] granting read ACE to C:\Users\vsath\AppData\Roaming\Microsoft\Windows\Recent for sandbox users
+[2026-11-04T13:20:43.445043900+00:00] granting read ACE to C:\Users\vsath\AppData\Roaming\Microsoft\Windows\SendTo for sandbox users
+[2026-11-04T13:20:43.452768900+00:00] granting read ACE to C:\Users\vsath\AppData\Roaming\Microsoft\Windows\Start Menu for sandbox users
+[2026-11-04T13:20:43.504393500+00:00] granting read ACE to C:\Users\vsath\AppData\Roaming\Microsoft\Windows\Templates for sandbox users
+[2026-11-04T13:20:43.508018+00:00] granting read ACE to C:\Users\vsath\calculate for sandbox users
+[2026-11-04T13:20:43.554737700+00:00] granting read ACE to C:\Users\vsath\Contacts for sandbox users
+[2026-11-04T13:20:43.557059200+00:00] granting read ACE to C:\Users\vsath\crypto-fraud-intelligence for sandbox users
+[2026-11-04T13:20:43.816123200+00:00] granting read ACE to C:\Users\vsath\data mangement for sandbox users
+[2026-11-04T13:20:43.825109800+00:00] granting read ACE to C:\Users\vsath\demo_01 for sandbox users
+[2026-11-04T13:20:43.937110700+00:00] granting read ACE to C:\Users\vsath\Documents for sandbox users
+[2026-11-04T13:20:43.953941800+00:00] granting read ACE to C:\Users\vsath\Downloads for sandbox users
+[2026-11-04T13:20:43.964022200+00:00] granting read ACE to C:\Users\vsath\Favorites for sandbox users
+[2026-11-04T13:20:43.972293800+00:00] granting read ACE to C:\Users\vsath\frontend for sandbox users
+[2026-11-04T13:20:43.982301+00:00] granting read ACE to C:\Users\vsath\grap transcation code for sandbox users
+[2026-11-04T13:20:43.984557600+00:00] granting read ACE to C:\Users\vsath\IdeaProjects for sandbox users
+[2026-11-04T13:20:45.146918100+00:00] granting read ACE to C:\Users\vsath\IDK for sandbox users
+[2026-11-04T13:20:45.149651100+00:00] granting read ACE to C:\Users\vsath\java script for sandbox users
+[2026-11-04T13:20:45.151247900+00:00] granting read ACE to C:\Users\vsath\Library for sandbox users
+[2026-11-04T13:20:45.154647900+00:00] granting read ACE to C:\Users\vsath\Links for sandbox users
+[2026-11-04T13:20:45.159441500+00:00] granting read ACE to C:\Users\vsath\movie ticket.ipynb for sandbox users
+[2026-11-04T13:20:45.161112900+00:00] granting read ACE to C:\Users\vsath\Music for sandbox users
+[2026-11-04T13:20:45.205042900+00:00] granting read ACE to C:\Users\vsath\my content and conpcet for sandbox users
+[2026-11-04T13:20:45.208646400+00:00] granting read ACE to C:\Users\vsath\New folder for sandbox users
+[2026-11-04T13:20:45.233636600+00:00] granting read ACE to C:\Users\vsath\NTUSER.DAT for sandbox users
+[2026-11-04T13:20:45.235063+00:00] granting read ACE to C:\Users\vsath\ntuser.dat.LOG1 for sandbox users
+[2026-11-04T13:20:45.236741600+00:00] granting read ACE to C:\Users\vsath\ntuser.dat.LOG2 for sandbox users
+[2026-11-04T13:20:45.238475300+00:00] granting read ACE to C:\Users\vsath\NTUSER.DAT{c822c1f0-0274-11f0-adb3-388d3d55d8fb}.TM.blf for sandbox users
+[2026-11-04T13:20:45.240255200+00:00] granting read ACE to C:\Users\vsath\NTUSER.DAT{c822c1f0-0274-11f0-adb3-388d3d55d8fb}.TM.blf.cnpf for sandbox users
+[2026-11-04T13:20:45.241716600+00:00] granting read ACE to C:\Users\vsath\NTUSER.DAT{c822c1f0-0274-11f0-adb3-388d3d55d8fb}.TMContainer00000000000000000001.regtrans-ms for sandbox users
+[2026-11-04T13:20:45.243198700+00:00] granting read ACE to C:\Users\vsath\NTUSER.DAT{c822c1f0-0274-11f0-adb3-388d3d55d8fb}.TMContainer00000000000000000001.regtrans-ms.cnpf for sandbox users
+[2026-11-04T13:20:45.244544300+00:00] granting read ACE to C:\Users\vsath\NTUSER.DAT{c822c1f0-0274-11f0-adb3-388d3d55d8fb}.TMContainer00000000000000000002.regtrans-ms for sandbox users
+[2026-11-04T13:20:45.246334+00:00] granting read ACE to C:\Users\vsath\NTUSER.DAT{c822c1f0-0274-11f0-adb3-388d3d55d8fb}.TMContainer00000000000000000002.regtrans-ms.cnpf for sandbox users
+[2026-11-04T13:20:45.247887+00:00] granting read ACE to C:\Users\vsath\ntuser.ini for sandbox users
+[2026-11-04T13:20:45.249258700+00:00] granting read ACE to C:\Users\vsath\OneDrive for sandbox users
+[2026-11-04T13:20:45.492719+00:00] granting read ACE to C:\Users\vsath\package-lock.json for sandbox users
+[2026-11-04T13:20:45.494518200+00:00] granting read ACE to C:\Users\vsath\Pictures for sandbox users
+[2026-11-04T13:20:45.567528600+00:00] granting read ACE to C:\Users\vsath\problem for sandbox users
+[2026-11-04T13:20:45.571046+00:00] granting read ACE to C:\Users\vsath\python basics for sandbox users
+[2026-11-04T13:20:45.578766200+00:00] granting read ACE to C:\Users\vsath\Saved Games for sandbox users
+[2026-11-04T13:20:45.581848500+00:00] granting read ACE to C:\Users\vsath\Searches for sandbox users
+[2026-11-04T13:20:45.586189200+00:00] granting read ACE to C:\Users\vsath\tn project for sandbox users
+[2026-11-04T13:20:45.588243+00:00] granting read ACE to C:\Users\vsath\understandme-billing for sandbox users
+[2026-11-04T13:20:45.591898+00:00] granting read ACE to C:\Users\vsath\Untitled-checkpoint.ipynb for sandbox users
+[2026-11-04T13:20:45.594303600+00:00] granting read ACE to C:\Users\vsath\Untitled.ipynb for sandbox users
+[2026-11-04T13:20:45.596041100+00:00] granting read ACE to C:\Users\vsath\untitled.txt for sandbox users
+[2026-11-04T13:20:45.598245700+00:00] granting read ACE to C:\Users\vsath\Untitled1.ipynb for sandbox users
+[2026-11-04T13:20:45.600152500+00:00] granting read ACE to C:\Users\vsath\Untitled2.ipynb for sandbox users
+[2026-11-04T13:20:45.601994300+00:00] granting read ACE to C:\Users\vsath\Untitled3.ipynb for sandbox users
+[2026-11-04T13:20:45.604157+00:00] granting read ACE to C:\Users\vsath\Untitled4.ipynb for sandbox users
+[2026-11-04T13:20:45.606525300+00:00] granting read ACE to C:\Users\vsath\Videos for sandbox users
+[2026-11-04T13:20:45.626546200+00:00] read ACL run completed
+[2026-11-04 18:50:45.964 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$env:PYTH
+[2026-11-04 18:50:46.636 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:20:46.692474900+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:20:46.746829300+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:20:46.766889900+00:00] read ACL run completed
+[2026-11-04T13:20:47.342191300+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:50:47.342 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:50:47.966 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:47.967 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:47.968 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:50:48.018 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:51:01.376 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+from p
+[2026-11-04 18:51:01.738 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:21:01.807449500+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:21:01.878486500+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:21:01.908053200+00:00] read ACL run completed
+[2026-11-04T13:21:02.633641400+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:51:02.633 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:51:02.970 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:51:02.971 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:51:02.971 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:51:03.012 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:51:19.010 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$env:PYTH
+[2026-11-04 18:51:19.610 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:21:19.661439800+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:21:19.702528300+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:21:19.715666+00:00] read ACL run completed
+[2026-11-04T13:21:20.214376400+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:51:20.214 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:51:20.714 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:51:20.715 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:51:20.716 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:51:20.757 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:51:32.189 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+& 'C:/Use
+[2026-11-04 18:51:33.319 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:21:33.463723200+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:21:33.606069600+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:21:33.715605400+00:00] read ACL run completed
+[2026-11-04T13:21:34.642719900+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:51:34.642 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:51:35.709 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:51:35.711 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:51:35.712 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:51:35.761 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 18:52:02.995 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+from p
+[2026-11-04 18:52:03.570 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:22:03.622918700+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:22:03.670848900+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:22:03.688585300+00:00] read ACL run completed
+[2026-11-04T13:22:04.181188+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 18:52:04.181 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 18:52:04.684 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:52:04.685 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:52:04.686 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 18:52:04.724 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 19:08:14.358 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$env:PYTH
+[2026-11-04 19:08:14.601 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:38:18.504024500+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:38:18.572666+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:38:18.588711600+00:00] read ACL run completed
+[2026-11-04T13:38:19.275639400+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 19:08:19.275 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 19:08:19.443 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:08:19.444 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:08:19.444 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:08:20.563 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 19:08:32.990 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+& 'C:/Use
+[2026-11-04 19:08:33.372 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:38:33.434112400+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:38:33.496247+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:38:33.516544100+00:00] read ACL run completed
+[2026-11-04T13:38:34.371426400+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 19:08:34.371 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 19:08:34.804 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:08:34.805 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:08:34.805 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:08:34.854 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 19:08:49.475 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+& 'C:/Use
+[2026-11-04 19:08:49.936 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:38:50.001532500+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:38:50.072849600+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:38:50.103598400+00:00] read ACL run completed
+[2026-11-04T13:38:50.966461100+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 19:08:50.966 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 19:08:51.384 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:08:51.385 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:08:51.385 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:08:51.427 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 19:09:03.276 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Child
+[2026-11-04 19:09:03.768 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:39:03.846876+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:39:03.927016700+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:39:03.960385+00:00] read ACL run completed
+[2026-11-04T13:39:05.035592600+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 19:09:05.035 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 19:09:05.494 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:09:05.495 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:09:05.496 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:09:05.545 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 19:09:23.883 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$env:PYTH
+[2026-11-04 19:09:24.276 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:39:24.344343100+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:39:24.420456400+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:39:24.454705500+00:00] read ACL run completed
+[2026-11-04T13:39:25.419528500+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 19:09:25.419 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 19:09:25.785 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:09:25.786 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:09:25.787 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:09:25.831 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-04 19:09:41.127 codex.exe] START: C:\Users\vsath\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+from p
+[2026-11-04 19:09:41.526 codex.exe] setup refresh: spawning C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-windows-sandbox-setup.exe (cwd=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9, payload_len=5360)
+[2026-11-04T13:39:41.588035+00:00] failed to grant non-inheriting read-attributes ACE on user profile C:\Users\vsath: open ACL target for root-only update (MAXIMUM_ALLOWED): The process cannot access the file because it is being used by another process. (os error 32); continuing setup
+[2026-11-04T13:39:41.653625700+00:00] read-acl-only mode: applying read ACLs
+[2026-11-04T13:39:41.681866800+00:00] read ACL run completed
+[2026-11-04T13:39:42.440050100+00:00] setup refresh: processed 4 write roots (read roots delegated); errors=[]
+[2026-11-04 19:09:42.440 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-11-04 19:09:42.764 codex.exe] helper copy: validating command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:09:42.765 codex.exe] helper copy: reused command-runner source=C:\Users\vsath\AppData\Local\OpenAI\Codex\bin\a159911ff70742e9\codex-command-runner.exe destination=C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:09:42.766 codex.exe] helper launch resolution: using copied command-runner path C:\Users\vsath\.codex\.sandbox-bin\codex-command-runner-0.166.0-alpha.6.exe
+[2026-11-04 19:09:42.813 codex-command-runner-0.166.0-alpha.6.exe] hide users: failed to hide current user profile dir (C:\Users\Default): SetFileAttributesW failed for C:\Users\Default: 5 (Access is denied.)
+[2026-11-05 05:15:18.618 codex.exe] MXC availability: true
+[2026-11-05 05:15:18.629 codex.exe] Windows sandbox selection: mxc
