@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dynamic Multi-Theme Color Engine */
+:root,
+[data-palette='emerald'] {
+  --brand-primary: 16 185 129;     /* Emerald 500 */
+  --brand-secondary: 6 182 212;    /* Cyan 500 */
+  --brand-ink: 5 150 105;          /* Emerald 600 (WCAG contrast on light) */
+}
+.dark[data-palette='emerald'],
+.dark [data-palette='emerald'],
+html.dark[data-palette='emerald'] {
+  --brand-ink: 52 211 153;         /* Emerald 400 on dark */
+}
+
+[data-palette='indigo'] {
+  --brand-primary: 99 102 241;     /* Indigo 500 */
+  --brand-secondary: 168 85 247;   /* Purple 500 */
+  --brand-ink: 79 70 229;          /* Indigo 600 */
+}
+html.dark[data-palette='indigo'] {
+  --brand-ink: 129 140 248;        /* Indigo 400 */
+}
+
+[data-palette='ocean'] {
+  --brand-primary: 14 165 233;     /* Sky 500 */
+  --brand-secondary: 45 212 191;   /* Teal 400 */
+  --brand-ink: 2 132 199;          /* Sky 600 */
+}
+html.dark[data-palette='ocean'] {
+  --brand-ink: 56 189 248;         /* Sky 400 */
+}
+
+[data-palette='amber'] {
+  --brand-primary: 245 158 11;     /* Amber 500 */
+  --brand-secondary: 244 63 94;    /* Rose 500 */
+  --brand-ink: 217 119 6;          /* Amber 600 */
+}
+html.dark[data-palette='amber'] {
+  --brand-ink: 251 191 36;         /* Amber 400 */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Subtle architectural grid tinted by active theme */
+.bg-tech-grid {
+  background-size: 42px 42px;
+  background-image:
+    linear-gradient(to right, rgb(var(--brand-primary) / 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(var(--brand-primary) / 0.065) 1px, transparent 1px);
+}
+
+.dark .bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgb(var(--brand-secondary) / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(var(--brand-secondary) / 0.06) 1px, transparent 1px);
+}
+
+/* Subtle Japanese dot-matrix pattern */
+.bg-jp-pattern {
+  background-size: 30px 30px;
+  background-image: radial-gradient(circle at 1px 1px, rgba(217, 67, 59, 0.14) 1px, transparent 0);
+}
+
+.dark .bg-jp-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(217, 67, 59, 0.22) 1px, transparent 0);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--brand-primary) / 0.65);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
